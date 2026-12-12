@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monster Gym Fitness — Əhmədli, Bakı</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a href="index.html" class="logo disp"><img src="logo.jpg" alt="">Monster <b>Gym</b></a><div class="lang"><button data-l="az">AZ</button><button data-l="ru">RU</button><button data-l="en">EN</button></div></div><nav><a href="index.html" data-t="nHome"></a><a href="plans.html" data-t="nPlans"></a><a href="training.html" data-t="nTrain" class=on></a><a href="trainers.html" data-t="nCo"></a><a href="gallery.html" data-t="nGal"></a><a href="contact.html" data-t="nCon"></a></nav></header>
+<main>
+<section id="muscles"><div class="wrap rv">
+<h2 data-t="mT"></h2><p class="lead" data-t="mS"></p>
+<div class="two">
+<div class="card"><svg viewBox="0 0 220 330" style="max-height:390px" aria-label="body">
+<circle cx="110" cy="30" r="22" fill="#33333c"/>
+<g class="m" data-m="shoulders"><ellipse cx="67" cy="75" rx="19" ry="17"/><ellipse cx="153" cy="75" rx="19" ry="17"/></g>
+<g class="m" data-m="chest"><path d="M84 64h25v45q-30 5-33-20z"/><path d="M136 64h-25v45q30 5 33-20z"/></g>
+<g class="m" data-m="arms"><path d="M50 88l24 5-10 50-22-5zM40 143l21 5-15 47-15-5zM170 88l-24 5 10 50 22-5zM180 143l-21 5 15 47 15-5z"/></g>
+<g class="m" data-m="core"><path d="M82 112h56l-8 60H90z"/></g>
+<g class="m" data-m="legs"><path d="M89 176h20l-4 82H78zM131 176h-20l4 82h27zM79 262h25l-6 60H84zM141 262h-25l6 60h14z"/></g>
+</svg></div>
+<div class="card"><h3 id="mName" style="font-size:30px;margin-bottom:8px"></h3><ul class="ex" id="ex"></ul><p class="note" data-t="mN"></p></div>
+</div></div></section><section id="plates"><div class="wrap rv">
+<h2 data-t="bT"></h2><p class="lead" data-t="bS"></p>
+<div class="card">
+<div class="kg"><span id="kg"></span> <span data-t="kgU"></span></div>
+<div class="bar" id="bar"></div>
+<input type="range" id="rng" min="20" max="200" step="2.5" value="60" aria-label="kg">
+<p class="note" id="side" style="text-align:center"></p>
+</div></div></section>
+</main>
+<footer><div class="wrap">Monster Gym Fitness · <span data-t="demo"></span></div></footer>
+<div class="dock"><a class="btn ghost" href="tel:+994555533305" data-t="call"></a><a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp</a></div>
+
+<script src="app.js"></script>
+</body>
+</html>
